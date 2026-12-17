@@ -1,0 +1,31 @@
+Date,Product,Category,Quantity,Unit_Price,Region,Customer_Type
+2024-01-05,Laptop,Electronics,2,899.99,North,Premium
+2024-01-07,Headphones,Electronics,5,79.99,South,Regular
+2024-01-08,Desk Chair,Furniture,3,149.50,East,Premium
+2024-01-10,Notebook,Stationery,20,4.99,West,Regular
+2024-01-12,Monitor,Electronics,1,249.99,North,Premium
+2024-01-15,Office Desk,Furniture,2,299.00,South,Regular
+2024-01-18,Mouse,Electronics,8,29.99,East,Regular
+2024-01-20,Pen Set,Stationery,15,12.50,West,Premium
+2024-01-22,Keyboard,Electronics,4,59.99,North,Regular
+2024-01-25,Bookshelf,Furniture,1,179.99,South,Premium
+2024-02-01,Laptop,Electronics,1,899.99,East,Premium
+2024-02-03,Notebook,Stationery,30,4.99,West,Regular
+2024-02-05,Headphones,Electronics,3,79.99,North,Regular
+2024-02-08,Desk Chair,Furniture,2,149.50,South,Premium
+2024-02-10,Monitor,Electronics,2,249.99,East,Regular
+2024-02-12,Pen Set,Stationery,10,12.50,West,Premium
+2024-02-15,Mouse,Electronics,6,29.99,North,Regular
+2024-02-18,Office Desk,Furniture,1,299.00,South,Premium
+2024-02-20,Keyboard,Electronics,3,59.99,East,Regular
+2024-02-22,Bookshelf,Furniture,2,179.99,West,Regular
+2024-03-01,Laptop,Electronics,3,899.99,North,Premium
+2024-03-03,Headphones,Electronics,4,79.99,South,Regular
+2024-03-05,Notebook,Stationery,25,4.99,East,Regular
+2024-03-08,Desk Chair,Furniture,1,149.50,West,Premium
+2024-03-10,Monitor,Electronics,1,249.99,North,Premium
+2024-03-12,Pen Set,Stationery,12,12.50,South,Regular
+2024-03-15,Mouse,Electronics,10,29.99,East,Premium
+2024-03-18,Office Desk,Furniture,2,299.00,West,Regular
+2024-03-20,Keyboard,Electronics,5,59.99,North,Regular
+2024-03-22,Bookshelf,Furniture,1,179.99,South,Premium
